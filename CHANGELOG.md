@@ -1,5 +1,31 @@
 # Changelog
 
+## [4.22.0](https://github.com/karimgarba/isaList/compare/v4.21.1...v4.22.0) (2026-12-20)
+
+
+### Features
+
+* **admin:** owner admin page — growth, catalog health, runtime flags ([#417](https://github.com/karimgarba/isaList/issues/417)) ([faa7f19](https://github.com/karimgarba/isaList/commit/faa7f19635e4deab0ed2faeea0361a4da5448807))
+* **billing:** Supporter tier via Stripe Checkout (off until keys set) ([#419](https://github.com/karimgarba/isaList/issues/419)) ([5ebc5e1](https://github.com/karimgarba/isaList/commit/5ebc5e16cf4f585196f5cd7ee5d4f435a832df83))
+* **catalog:** TV metadata from isalist-catalog behind CATALOG_TV_SYNC ([#416](https://github.com/karimgarba/isaList/issues/416)) ([1dd21e6](https://github.com/karimgarba/isaList/commit/1dd21e682b1a754eb80726eb683963ac89fc4f78))
+* **frontend:** generated title cards for missing or broken covers ([#415](https://github.com/karimgarba/isaList/issues/415)) ([f6b39b5](https://github.com/karimgarba/isaList/commit/f6b39b56a51b774eb010b4f1828c2a35722e08a3))
+
+
+### Bug Fixes
+
+* **browse:** See all no longer lands on the last tag picked ([#444](https://github.com/karimgarba/isaList/issues/444)) ([8651408](https://github.com/karimgarba/isaList/commit/86514089fd44ed7e8f9c8d8bc1fec756c5a5f42f))
+* **clubs:** stop chat polling on 401/403, signed out, or hidden tab; serve /favicon.ico ([#407](https://github.com/karimgarba/isaList/issues/407)) ([114001c](https://github.com/karimgarba/isaList/commit/114001cb84adb81578cbe5a3ea58a5017fcebe1e))
+* **growth:** share buttons, return-after-sign-in, sign-up prompt, unfurlers, MAL manga import ([#418](https://github.com/karimgarba/isaList/issues/418)) ([88180b5](https://github.com/karimgarba/isaList/commit/88180b542eef5430beeba8a53ff1e328fd491b03))
+* **rate:** dismissed Quick rate cards stay dismissed ([#443](https://github.com/karimgarba/isaList/issues/443)) ([dd3cafe](https://github.com/karimgarba/isaList/commit/dd3cafe8695220ff0555b64d71a04a7deb806e7d))
+* **ui:** swipe, trailer reel and quick rate fit a phone screen ([#402](https://github.com/karimgarba/isaList/issues/402)) ([15236d6](https://github.com/karimgarba/isaList/commit/15236d674fbc224b032c68c56d5468cf738a60a7))
+
+
+### Performance Improvements
+
+* **frontend:** lazy-load search person avatars and aggregated-card avatars ([#405](https://github.com/karimgarba/isaList/issues/405)) ([3db1339](https://github.com/karimgarba/isaList/commit/3db1339b5c544efc5da08973d6def6beb0431676))
+* **frontend:** ship only the rendered changelog releases ([#409](https://github.com/karimgarba/isaList/issues/409)) ([311e739](https://github.com/karimgarba/isaList/commit/311e739a20299219aa3d406b93635aa2715928bf))
+* **posters:** serve w185 TMDB posters to 1x screens via srcset ([#366](https://github.com/karimgarba/isaList/issues/366)) ([fd6b730](https://github.com/karimgarba/isaList/commit/fd6b73045909f50f7c3e1a6542c6ad09c4623f04))
+
 ## [4.21.1](https://github.com/karimgarba/isaList/compare/v4.21.0...v4.21.1) (2026-11-05)
 
 
