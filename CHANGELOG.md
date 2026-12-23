@@ -1,5 +1,17 @@
 # Changelog
 
+## [4.23.0](https://github.com/karimgarba/isaList/compare/v4.22.0...v4.23.0) (2026-12-23)
+
+
+### Features
+
+* **for-you:** serve stale pools through deploys and count real views ([#454](https://github.com/karimgarba/isaList/issues/454)) ([df933f6](https://github.com/karimgarba/isaList/commit/df933f665ed2f6018b990235eb37f15fd9b7208d))
+
+
+### Bug Fixes
+
+* **browse:** no more news, talk shows and soaps; rails stop repeating ([#450](https://github.com/karimgarba/isaList/issues/450)) ([2c9cd4b](https://github.com/karimgarba/isaList/commit/2c9cd4bb3c5ab72dbb026da088de0e6dbaea0af1))
+
 ## [4.22.0](https://github.com/karimgarba/isaList/compare/v4.21.1...v4.22.0) (2026-12-20)
 
 
