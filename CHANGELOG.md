@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.23.1](https://github.com/karimgarba/isaList/compare/v4.23.0...v4.23.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **library:** keep start and finish dates as the user left them ([#460](https://github.com/karimgarba/isaList/issues/460)) ([dd283fd](https://github.com/karimgarba/isaList/commit/dd283fdb0430af3e22388dfc3ce86a663e878b81))
+
 ## [4.23.0](https://github.com/karimgarba/isaList/compare/v4.22.0...v4.23.0) (2026-12-23)
 
 
