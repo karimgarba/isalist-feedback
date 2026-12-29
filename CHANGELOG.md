@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.27.0](https://github.com/karimgarba/isaList/compare/v4.26.0...v4.27.0) (2026-12-29)
+
+
+### Features
+
+* **anime:** season label from AniList's own season ([c885c11](https://github.com/karimgarba/isaList/commit/c885c1117dff31b39727f6be1948964e120b1337))
+* **title:** next episode for any show; place a film in its collection ([18360fe](https://github.com/karimgarba/isaList/commit/18360fe6e10f972941e8974a040bdb67693a736b))
+
 ## [4.26.0](https://github.com/karimgarba/isaList/compare/v4.25.0...v4.26.0) (2026-12-29)
 
 
