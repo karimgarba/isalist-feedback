@@ -1,5 +1,17 @@
 # Changelog
 
+## [4.24.0](https://github.com/karimgarba/isaList/compare/v4.23.1...v4.24.0) (2026-12-29)
+
+
+### Features
+
+* say that invite-only club members see a followers-only library ([958b279](https://github.com/karimgarba/isaList/commit/958b279ba41382234529c63ff4ff9e10a9f4f637))
+
+
+### Bug Fixes
+
+* **profile:** show the library tab whenever the API allows the library ([2108ae8](https://github.com/karimgarba/isaList/commit/2108ae8dca012cb6f0006a0ebd3dff72e8ebfeda))
+
 ## [4.23.1](https://github.com/karimgarba/isaList/compare/v4.23.0...v4.23.1) (2026-12-23)
 
 
