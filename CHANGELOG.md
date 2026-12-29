@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.24.1](https://github.com/karimgarba/isaList/compare/v4.24.0...v4.24.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **security:** only the owner switches a club's audience, and members hear of invite-only ([913162c](https://github.com/karimgarba/isaList/commit/913162ce74d55c8103e445ceb919179e01f71bb4))
+
 ## [4.24.0](https://github.com/karimgarba/isaList/compare/v4.23.1...v4.24.0) (2026-12-29)
 
 
