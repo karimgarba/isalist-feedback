@@ -1,5 +1,17 @@
 # Changelog
 
+## [4.26.0](https://github.com/karimgarba/isaList/compare/v4.25.0...v4.26.0) (2026-12-29)
+
+
+### Features
+
+* **seo:** prerender the head and noscript body of every static route ([6334e95](https://github.com/karimgarba/isaList/commit/6334e9581170fbb979b86147ddeafc5e7c85692d))
+
+
+### Bug Fixes
+
+* **seo:** keep the remaining signed-in pages out of the index ([4d08519](https://github.com/karimgarba/isaList/commit/4d085192071063d7f55b9feabe5f28ea1f04592f))
+
 ## [4.25.0](https://github.com/karimgarba/isaList/compare/v4.24.4...v4.25.0) (2026-12-29)
 
 
