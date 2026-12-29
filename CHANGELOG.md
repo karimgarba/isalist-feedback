@@ -1,5 +1,18 @@
 # Changelog
 
+## [4.25.0](https://github.com/karimgarba/isaList/compare/v4.24.4...v4.25.0) (2026-12-29)
+
+
+### Features
+
+* **title:** facts line, anime characters, crew by job, honest empty states ([3c9effc](https://github.com/karimgarba/isaList/commit/3c9effc6aff6e2a98df68a9d8fd6ed38193525e1))
+
+
+### Bug Fixes
+
+* **for-you:** name a seed only for a rare shared theme, a small studio or a person; rails skip grid titles ([cfdd19a](https://github.com/karimgarba/isaList/commit/cfdd19aee17407a8e8a8c0f163972227fb52229e))
+* **title:** facts never break mid-fact, MAL character names read naturally, region only when the browser states one ([96cf489](https://github.com/karimgarba/isaList/commit/96cf489d72ff5d97eb8793fa64413faf52309bc3))
+
 ## [4.24.4](https://github.com/karimgarba/isaList/compare/v4.24.3...v4.24.4) (2026-12-29)
 
 
