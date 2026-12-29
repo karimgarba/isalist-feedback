@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.24.2](https://github.com/karimgarba/isaList/compare/v4.24.1...v4.24.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* **for-you:** specific reasons only, quality floor, full pages, one row per franchise ([91afaff](https://github.com/karimgarba/isaList/commit/91afafffbd9d54d6554dfdba82b6e2eaac47da55))
+
 ## [4.24.1](https://github.com/karimgarba/isaList/compare/v4.24.0...v4.24.1) (2026-12-29)
 
 
