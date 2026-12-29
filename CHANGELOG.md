@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.24.4](https://github.com/karimgarba/isaList/compare/v4.24.3...v4.24.4) (2026-12-29)
+
+
+### Bug Fixes
+
+* **security:** refuse API paths that a route param walks out of ([754aec8](https://github.com/karimgarba/isaList/commit/754aec81592990b0980a68d05aa698559827038c))
+
 ## [4.24.3](https://github.com/karimgarba/isaList/compare/v4.24.2...v4.24.3) (2026-12-29)
 
 
