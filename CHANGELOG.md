@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.24.3](https://github.com/karimgarba/isaList/compare/v4.24.2...v4.24.3) (2026-12-29)
+
+
+### Bug Fixes
+
+* **for-you:** concrete links only in because-rows, no nudge for active users, 200 MiB backfill guard ([7355825](https://github.com/karimgarba/isaList/commit/735582542d7eb18322e75f1ae36eb33b3cbcca35))
+
 ## [4.24.2](https://github.com/karimgarba/isaList/compare/v4.24.1...v4.24.2) (2026-12-29)
 
 
