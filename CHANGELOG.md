@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.27.1](https://github.com/karimgarba/isaList/compare/v4.27.0...v4.27.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **csp:** drop unused ad hosts from the site CSP ([f51946d](https://github.com/karimgarba/isaList/commit/f51946d74ca22591780bb3007e2a7ade75aedf5a))
+* **pwa:** notification clicks only open isalist pages ([aa74f39](https://github.com/karimgarba/isaList/commit/aa74f3933999a43ea9ba3147c48566b0ecfd31e8))
+
 ## [4.27.0](https://github.com/karimgarba/isaList/compare/v4.26.0...v4.27.0) (2026-12-29)
 
 
