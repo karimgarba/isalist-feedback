@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.27.2](https://github.com/karimgarba/isaList/compare/v4.27.1...v4.27.2) (2026-12-30)
+
+
+### Bug Fixes
+
+* **clubs:** no "from null" when a nomination's nominator is hidden ([b23ae6d](https://github.com/karimgarba/isaList/commit/b23ae6dc834405bfc054202922e6a15efa513c8b))
+
 ## [4.27.1](https://github.com/karimgarba/isaList/compare/v4.27.0...v4.27.1) (2026-12-29)
 
 
