@@ -1,5 +1,25 @@
 # Changelog
 
+## [4.27.3](https://github.com/karimgarba/isaList/compare/v4.27.2...v4.27.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* **cache:** keep an edit when the page reloads straight after it ([0524b3e](https://github.com/karimgarba/isaList/commit/0524b3e52573699107b2bae456b70bd5f8cd1289))
+* **for-you:** tell an empty library its picks are popular ones ([b5105a6](https://github.com/karimgarba/isaList/commit/b5105a649e1e7b881a8937f19f7598ad9f18b9bc))
+* **legal:** spell isalist one way and link Terms to the contact page ([e91d6ba](https://github.com/karimgarba/isaList/commit/e91d6baf468e941a073d66867e0b9d82944986f2))
+* **library:** ask before removing a title from the library ([f0f24d7](https://github.com/karimgarba/isaList/commit/f0f24d774fc5a564202b1d848bc58b8aab820b92))
+* **library:** show and save a completed title at full progress ([48be840](https://github.com/karimgarba/isaList/commit/48be840581e7a3900a55a8cf5facdf77de173854))
+* **library:** the select box ticks by mouse and keyboard ([e653670](https://github.com/karimgarba/isaList/commit/e6536709343a060337e8aab4aa4032021f38a2ed))
+* **lists:** empty tabs say what to do next, tab counts read as counts ([ba0db5d](https://github.com/karimgarba/isaList/commit/ba0db5d654dc60b4777e469fd08b5ef657656179))
+* **lists:** name the default sort list order and word the delete dialog by count ([cb85a95](https://github.com/karimgarba/isaList/commit/cb85a95a7e08b0a34f33b620680a88c91335ddf5))
+* search filters, lost edits and the rest of the full site pass ([985afcd](https://github.com/karimgarba/isaList/commit/985afcd75dce035dc46931f8d1835a2fe5fe8534))
+* **search:** limit searches to 200 characters and show a refused people search ([aacc36e](https://github.com/karimgarba/isaList/commit/aacc36ede3806756cf5f85981bcf631048b81cf4))
+* **search:** send the filters, and stop dropping three small actions ([26e1493](https://github.com/karimgarba/isaList/commit/26e1493038555971e1dca9af9e9532beab3ea9e9))
+* **seo:** a filter change no longer resets a page's title and robots ([5e2ff2d](https://github.com/karimgarba/isaList/commit/5e2ff2d1762288f3f97637d9bd4bfc695b28d205))
+* **seo:** a title page keeps its name after the slug redirect ([87066e1](https://github.com/karimgarba/isaList/commit/87066e1bcb403d58212c891a2a6fc44a321b957f))
+* **settings:** show why a save was refused, drop the avatar link field, label the theme choice ([e61e1e3](https://github.com/karimgarba/isaList/commit/e61e1e382a659265ea801daa2f012403482b6bee))
+
 ## [4.27.2](https://github.com/karimgarba/isaList/compare/v4.27.1...v4.27.2) (2026-12-30)
 
 
