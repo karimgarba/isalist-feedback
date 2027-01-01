@@ -1,5 +1,17 @@
 # Changelog
 
+## [4.28.0](https://github.com/karimgarba/isaList/compare/v4.27.3...v4.28.0) (2027-01-01)
+
+
+### Features
+
+* **for-you:** name the real link, and treat catalog picks like any other ([d275835](https://github.com/karimgarba/isaList/commit/d275835cbc5b3889afdbc387333567b012aed175))
+
+
+### Bug Fixes
+
+* **cards:** show titles you own as owned in every row, with a status menu ([f8de0cd](https://github.com/karimgarba/isaList/commit/f8de0cd3abc573a8e70b9e96e0f5290c038073f8))
+
 ## [4.27.3](https://github.com/karimgarba/isaList/compare/v4.27.2...v4.27.3) (2026-12-31)
 
 
